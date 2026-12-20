@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CivicSense — Autonomous Civic Issue Intelligence & Resolution Platform
 
 CivicSense is a full-stack civic issue reporting, AI-assisted triage, human supervisor review, and municipal resolution platform built with **React + Vite + Redux Toolkit** on the frontend and **Node.js + Express + MongoDB + Mongoose** on the backend.
@@ -92,3 +93,6 @@ npm run build
 3. **Human Review Gate**: Sign in as Admin, show the pending review queue, edit/approve & assign the report to a Department Officer, and inspect the Audit Log.
 4. **Officer Resolution**: Sign in as the assigned Department Officer, add a progress update (`In Progress`), then mark `Resolved` with resolution notes.
 5. **Citizen Tracking & Edit/Delete**: Sign back in as Citizen to view the complete status timeline, edit/delete a pending report, and verify audit history visibility across all three roles.
+=======
+# Final-Project
+>>>>>>> f97071440465de2fd851653272610f18b1fbc13c
